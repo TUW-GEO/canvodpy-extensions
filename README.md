@@ -70,6 +70,20 @@ just docs         # Preview documentation locally
 
 Full documentation is available at **[extensions.canvodpy.eu](https://extensions.canvodpy.eu/)**.
 
+## New packages
+
+A new `canvod-*` package starts from the
+[copier-canvod](https://github.com/TUW-GEO/copier-canvod) template:
+
+```bash
+uvx copier copy --trust gh:TUW-GEO/copier-canvod canvod-<name>
+```
+
+It creates a repository of its own, built like this one and reduced to one
+package. `MOVING.md` in the generated repository says how the package moves
+into canvodpy-extensions later. The canVODpy maintainers decide whether it
+moves, so open an issue here first.
+
 ## Contributing
 
 Contributions of all kinds are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
