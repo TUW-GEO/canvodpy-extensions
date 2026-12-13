@@ -50,8 +50,8 @@ automatically by the uv workspace (`packages/*`). Each package is versioned
 on its own and published to PyPI (see Releasing below). A package lists
 every dependency it needs, with no extras. See
 `packages/canvod-filemap` for the expected layout (`pyproject.toml`, `src/`,
-`tests/`, `README.md`). A package written outside this repository starts
-from the [copier-canvod](https://github.com/TUW-GEO/copier-canvod)
+`tests/`, `README.md`). A new package can also start in its own
+repository, from the [copier-canvod](https://github.com/TUW-GEO/copier-canvod)
 template; open an issue before moving it here.
 
 ## Development workflow
