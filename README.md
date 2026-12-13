@@ -3,6 +3,7 @@
 [![Python](https://img.shields.io/badge/python-3.14-blue.svg)](https://www.python.org/)
 [![REUSE](https://img.shields.io/badge/REUSE-3.3-blue)](https://reuse.software/)
 [![fair-software.eu](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8B%20%20%E2%97%8F%20%20%E2%97%8B-orange)](https://fair-software.eu)
+[![New package: copier-canvod](https://img.shields.io/badge/new%20package-copier--canvod-blue)](https://github.com/TUW-GEO/copier-canvod)
 
 <p align="center">
   <picture>
