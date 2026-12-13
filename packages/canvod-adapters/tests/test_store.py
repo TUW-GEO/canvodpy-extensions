@@ -67,3 +67,17 @@ def test_export_from_a_group(store, gnssvod_file, tmp_path):
         )
         prov = Provenance.from_attrs(exported.attrs)
     assert (prov.direction, prov.source) == ("export", "gnssvod/a")
+
+
+def test_log_book_names_the_file_without_its_path(store, gnssvod_file):
+    """A shared store must not carry the folders of the importing computer."""
+    import json
+
+    adapter = GnssvodVod(bands=BANDS, time_system="GPS")
+    import_vod(adapter, gnssvod_file, store, "a")
+
+    with store.readonly_session() as session:
+        log_book = store.load_metadata(session.store, "gnssvod/a")
+    [recorded] = log_book["source_gnss_stores"].to_list()
+
+    assert json.loads(recorded) == {"gnssvod": {"file": "vod.nc"}}
