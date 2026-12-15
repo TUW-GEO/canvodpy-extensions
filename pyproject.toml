@@ -22,6 +22,25 @@ exclude-newer = "1 week"
 # (.claude/skills/canvodpy-dependency).
 exclude-newer-package = { canvodpy = false, canvod-auxiliary = false, canvod-config = false, canvod-grids = false, canvod-ops = false, canvod-preflight = false, canvod-readers = false, canvod-store = false, canvod-store-metadata = false, canvod-utils = false, canvod-viz = false, canvod-vod = false }
 
+# canvod-adapters records the imported file in the VOD log book in the shape
+# canvod-store 2.0.0 accepts (#151), which is not on PyPI yet. canvodpy's main
+# until v2.0.0 is released; then these lines go and the bounds rise to 2.0.0.
+# All canvodpy packages come from the same branch, so the extensions are
+# tested against one canvodpy state.
+[tool.uv.sources]
+canvodpy = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "canvodpy", branch = "main" }
+canvod-auxiliary = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-auxiliary", branch = "main" }
+canvod-config = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-config", branch = "main" }
+canvod-grids = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-grids", branch = "main" }
+canvod-ops = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-ops", branch = "main" }
+canvod-preflight = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-preflight", branch = "main" }
+canvod-readers = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-readers", branch = "main" }
+canvod-store = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-store", branch = "main" }
+canvod-store-metadata = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-store-metadata", branch = "main" }
+canvod-utils = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-utils", branch = "main" }
+canvod-viz = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-viz", branch = "main" }
+canvod-vod = { git = "https://github.com/TUW-GEO/canvodpy.git", subdirectory = "packages/canvod-vod", branch = "main" }
+
 # ============================================================================
 # Development Dependencies (Workspace-wide)
 # ============================================================================
