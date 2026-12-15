@@ -66,7 +66,9 @@ def import_vod(
         group_name=group_name,
         dataset=ds,
         source_file_hashes={tool: file_hash(path)},
-        source_gnss_stores={tool: str(path)},
+        # The file by name: its hash is in source_file_hashes, and a path
+        # would name the folders of the computer that imported it.
+        source_gnss_stores={tool: {"file": path.name}},
         calculator_name=tool,
         commit_message=f"Imported {tool} VOD from {path.name}",
     )
