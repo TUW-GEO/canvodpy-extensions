@@ -471,7 +471,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "apache-airflow", specifier = ">=3.3.2" },
+    { name = "apache-airflow", specifier = ">=3.4.0" },
     { name = "canvod-config", specifier = ">=1.0.0" },
     { name = "canvod-utils", specifier = ">=1.0.0" },
     { name = "canvodpy", specifier = ">=1.0.0" },
